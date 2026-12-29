@@ -45,7 +45,7 @@ layers:
   - $$mdi:apple-keyboard-command$$
   - {t: '$$mdi:backspace-reverse-outline$$', h: Symbol}
   - {t: F2, h: ALLOW}
-  - {t: LANG ZENKAKUHANKAKU, h: 'NUMBER,FN'}
+  - {t: LANG5, h: 'NUMBER,FN'}
   - {t: '$$mdi:backspace$$', type: backspace}
   - {t: '$$mdi:keyboard-return$$', h: ALLOW}
   - {t: F9, h: 'NUMBER,FN'}
