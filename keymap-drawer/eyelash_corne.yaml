@@ -48,7 +48,7 @@ layers:
   - {t: LANG5, h: 'NUMBER,FN'}
   - {t: '$$mdi:backspace$$', type: backspace}
   - {t: '$$mdi:keyboard-return$$', h: ALLOW}
-  - {t: F9, h: 'NUMBER,FN'}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   NUMBER,FN:
   - {t: '$$mdi:transfer$$', type: trans}
   - Sft+Gui+$$mdi:arrow-left-bold$$
@@ -97,7 +97,7 @@ layers:
   - {type: held}
   - .
   - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: held alternate}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   ALLOW:
   - {t: '$$mdi:transfer$$', type: trans}
   - Ctl+Sft+$$mdi:keyboard-tab$$
