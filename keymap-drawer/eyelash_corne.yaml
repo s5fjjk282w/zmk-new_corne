@@ -42,7 +42,7 @@ layers:
   - {t: ',', s: <}
   - .
   - '~'
-  - {t: '$$mdi:apple-keyboard-command$$', h: '$$mdi:apple-keyboard-shift$$'}
+  - $$mdi:apple-keyboard-command$$
   - {t: '$$mdi:backspace-reverse-outline$$', h: Symbol}
   - {t: F2, h: ALLOW}
   - {t: LANG ZENKAKUHANKAKU, h: 'NUMBER,FN'}
